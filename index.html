@@ -573,7 +573,7 @@
         <div>
           <h1>Mac mini (M1) SSD &amp; Powered Hub Upgrade Dashboard</h1>
           <p class="subtitle">
-            Curated parts, pricing estimates (December 2026), and compatible combinations to replace your bus-powered 2.5&Prime; SATA enclosure and offload USB power from your Mac mini&rsquo;s <code>VDDMAIN</code> rail.
+            Curated parts, pricing estimates (December 2026, $CAD), and compatible combinations to replace your bus-powered 2.5&Prime; SATA enclosure and offload USB power from your Mac mini&rsquo;s <code>VDDMAIN</code> rail.
           </p>
         </div>
         <span class="badge ok">Target: Macmini9,1 &middot; 10 Gbps USB 3.2 Gen 2 / TB3</span>
@@ -602,15 +602,15 @@
           <div>
             <div class="preset-header">
               <h3>1. Budget 1TB + Powered Hub</h3>
-              <span class="preset-price">~$198</span>
+              <span class="preset-price">~$222 CAD</span>
             </div>
             <p class="subtitle" style="font-size: 0.86rem; margin: 0.35rem 0 0.65rem;">
               Best low-cost upgrade to double your speed and isolate power.
             </p>
             <ul class="preset-list">
-              <li>Kingston NV3 1TB PCIe 4.0 NVMe (~$145)</li>
-              <li>Sabrent EC-SNVE 10Gbps Enclosure (~$25)</li>
-              <li>Sabrent 10Gbps Hub w/ Power (~$28)</li>
+              <li>Kingston NV3 1TB PCIe 4.0 NVMe (~$148 CAD)</li>
+              <li>Sabrent EC-SNVE 10Gbps Enclosure (~$35 CAD)</li>
+              <li>Sabrent 10Gbps Hub w/ Power (~$39 CAD)</li>
             </ul>
           </div>
           <div class="preset-actions">
@@ -622,19 +622,19 @@
           <div>
             <div class="preset-header">
               <h3>2. Sweet Spot 1TB + 10-in-1 Hub</h3>
-              <span class="preset-price">~$217–$240</span>
+              <span class="preset-price">~$283 CAD</span>
             </div>
             <p class="subtitle" style="font-size: 0.86rem; margin: 0.35rem 0 0.65rem;">
-              Faster NAND + full desk hub (2.5GbE, HDMI, 10Gbps ports).
+              Good balance + full desk hub (2.5GbE, HDMI, 10Gbps ports).
             </p>
             <ul class="preset-list">
-              <li>WD Blue SN5100 1TB PCIe 4.0 (~$140)</li>
-              <li>Sabrent EC-SNVE 10Gbps Enclosure (~$25)</li>
-              <li>Plugable USBC-10IN1E (~$52–$75)</li>
+              <li>Kingston NV3 1TB PCIe 4.0 NVMe (~$148 CAD)</li>
+              <li>Sabrent EC-SNVE 10Gbps Enclosure (~$35 CAD)</li>
+              <li>Plugable USBC-10IN1E (~$100 CAD)</li>
             </ul>
           </div>
           <div class="preset-actions">
-            <button type="button" class="primary load-preset" data-ssd="wd-sn5100-1tb" data-enc="sabrent-ec-snve" data-hub="plugable-10in1">Load in Builder</button>
+            <button type="button" class="primary load-preset" data-ssd="kingston-nv3-1tb" data-enc="sabrent-ec-snve" data-hub="plugable-10in1">Load in Builder</button>
           </div>
         </article>
 
@@ -642,15 +642,15 @@
           <div>
             <div class="preset-header">
               <h3>3. Pro 2TB Heavy Dev Rig</h3>
-              <span class="preset-price">~$472–$495</span>
+              <span class="preset-price">~$622 CAD</span>
             </div>
             <p class="subtitle" style="font-size: 0.86rem; margin: 0.35rem 0 0.65rem;">
               DRAM-cached 2TB drive for Xcode, Android AVDs, and large builds.
             </p>
             <ul class="preset-list">
-              <li>Samsung 990 PRO 2TB PCIe 4.0 (~$390)</li>
-              <li>UGREEN 10Gbps NVMe Enclosure (~$30)</li>
-              <li>Plugable USBC-10IN1E (~$52–$75)</li>
+              <li>Samsung 990 PRO 2TB PCIe 4.0 (~$480 CAD)</li>
+              <li>UGREEN 10Gbps NVMe Enclosure (~$42 CAD)</li>
+              <li>Plugable USBC-10IN1E (~$100 CAD)</li>
             </ul>
           </div>
           <div class="preset-actions">
@@ -681,8 +681,8 @@
         <div class="summary-panel" aria-live="polite">
           <div class="summary-metrics">
             <div class="metric">
-              <span class="metric-label">Estimated Total</span>
-              <span class="metric-value" id="total-price">$0</span>
+              <span class="metric-label">Estimated Total ($CAD)</span>
+              <span class="metric-value" id="total-price">$0 CAD</span>
             </div>
             <div class="metric">
               <span class="metric-label">Mac mini Speed</span>
@@ -712,14 +712,14 @@
       <div tabindex="0" role="region" aria-labelledby="parts-table-caption" class="table-wrapper">
         <table id="parts-table">
           <caption id="parts-table-caption">
-            Click any column header to sort. Prices shown are Dec 2026 USD estimates; open the Canadian store links for live CAD pricing.
+            Click any column header to sort. All estimates are in $CAD (Dec 2026); open store links for live pricing.
           </caption>
           <thead>
             <tr>
               <th scope="col" data-type="text"><button type="button" commandfor="parts-table" command="--sort" aria-description="Sortable">Product</button></th>
               <th scope="col" data-type="text"><button type="button" commandfor="parts-table" command="--sort" aria-description="Sortable">Category</button></th>
               <th scope="col" data-type="text"><button type="button" commandfor="parts-table" command="--sort" aria-description="Sortable">Key Spec</button></th>
-              <th scope="col" data-type="number"><button type="button" commandfor="parts-table" command="--sort" aria-description="Sortable">Est. Price</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="parts-table" command="--sort" aria-description="Sortable">Est. Price ($CAD)</button></th>
               <th scope="col" data-type="text"><button type="button" commandfor="parts-table" command="--sort" aria-description="Sortable">Mac Speed</button></th>
               <th scope="col">Shopping Links</th>
             </tr>
@@ -737,8 +737,8 @@
         name: "Kingston NV3 1TB",
         category: "NVMe SSD",
         spec: "1TB · PCIe 4.0 · DRAM-less",
-        price: 145,
-        priceDisplay: "~$139–$157",
+        price: 148,
+        priceDisplay: "~$130–$165 CAD",
         speed: "~1,000 MB/s (in 10G enc.)",
         powerNote: "Low-cost Gen 4 entry",
         amazon: "https://www.amazon.ca/s?k=Kingston+NV3+1TB+NVMe+SSD",
@@ -746,25 +746,25 @@
         neweggca: "https://www.newegg.ca/p/pl?d=Kingston+NV3+1TB"
       },
       {
-        id: "wd-sn5100-1tb",
-        name: "WD Blue SN5100 1TB",
+        id: "wd-sn5000-1tb",
+        name: "WD Blue / SanDisk SN5000 1TB",
         category: "NVMe SSD",
-        spec: "1TB · PCIe 4.0 · Power-efficient",
-        price: 140,
-        priceDisplay: "~$120–$145",
+        spec: "1TB · PCIe 4.0 · TLC NAND",
+        price: 255,
+        priceDisplay: "~$240–$278 CAD",
         speed: "~1,000 MB/s (in 10G enc.)",
-        powerNote: "Great power efficiency",
-        amazon: "https://www.amazon.ca/s?k=WD+Blue+SN5100+1TB+NVMe",
-        bestbuy: "https://www.bestbuy.ca/en-ca/search?search=WD+Blue+SN5100+1TB",
-        neweggca: "https://www.newegg.ca/p/pl?d=WD+Blue+SN5100+1TB"
+        powerNote: "Same drive under WD/SanDisk",
+        amazon: "https://www.amazon.ca/s?k=WD+Blue+SN5000+1TB+NVMe",
+        bestbuy: "https://www.bestbuy.ca/en-ca/search?search=SN5000+1TB",
+        neweggca: "https://www.newegg.ca/p/pl?d=WD+Blue+SN5000+1TB"
       },
       {
         id: "wd-sn7100-1tb",
         name: "WD Black SN7100 1TB",
         category: "NVMe SSD",
         spec: "1TB · PCIe 4.0 · High IOPS",
-        price: 185,
-        priceDisplay: "~$184–$185",
+        price: 310,
+        priceDisplay: "~$290–$330 CAD",
         speed: "~1,000 MB/s (in 10G enc.)",
         powerNote: "Strong sustained writes",
         amazon: "https://www.amazon.ca/s?k=WD+Black+SN7100+1TB+NVMe",
@@ -776,8 +776,8 @@
         name: "Kingston NV3 2TB",
         category: "NVMe SSD",
         spec: "2TB · PCIe 4.0 · Budget 2TB",
-        price: 280,
-        priceDisplay: "~$280",
+        price: 295,
+        priceDisplay: "~$220–$380 CAD",
         speed: "~1,000 MB/s (in 10G enc.)",
         powerNote: "Best budget 2TB option",
         amazon: "https://www.amazon.ca/s?k=Kingston+NV3+2TB+NVMe+SSD",
@@ -789,8 +789,8 @@
         name: "Samsung 990 PRO 2TB",
         category: "NVMe SSD",
         spec: "2TB · PCIe 4.0 · DRAM Cache",
-        price: 390,
-        priceDisplay: "~$389.99",
+        price: 480,
+        priceDisplay: "~$460–$600 CAD",
         speed: "~1,050 MB/s (in 10G enc.)",
         powerNote: "Top endurance & DRAM",
         amazon: "https://www.amazon.ca/s?k=Samsung+990+PRO+2TB+NVMe",
@@ -802,8 +802,8 @@
         name: "Sabrent Tool-Free NVMe Enclosure (EC-SNVE)",
         category: "Enclosure",
         spec: "10 Gbps USB 3.2 Gen 2 · Aluminum",
-        price: 25,
-        priceDisplay: "~$22–$26",
+        price: 35,
+        priceDisplay: "~$32–$38 CAD",
         speed: "Up to 1,000 MB/s",
         powerNote: "Tool-free + thermal pad",
         amazon: "https://www.amazon.ca/s?k=Sabrent+EC-SNVE+NVMe+Enclosure",
@@ -814,8 +814,8 @@
         name: "UGREEN 10Gbps M.2 NVMe Enclosure",
         category: "Enclosure",
         spec: "10 Gbps USB 3.2 Gen 2 · Tool-Free",
-        price: 30,
-        priceDisplay: "~$28–$35",
+        price: 42,
+        priceDisplay: "~$38–$48 CAD",
         speed: "Up to 1,000 MB/s",
         powerNote: "Aluminum heatsink shell",
         amazon: "https://www.amazon.ca/s?k=UGREEN+10Gbps+M.2+NVMe+Enclosure",
@@ -827,8 +827,8 @@
         name: "Sabrent 10Gbps USB-C Hub (HB-TG5 / Powered)",
         category: "Powered Hub",
         spec: "10 Gbps USB-A/C · Compact",
-        price: 28,
-        priceDisplay: "~$21–$35",
+        price: 39,
+        priceDisplay: "~$30–$48 CAD",
         speed: "10 Gbps per port",
         powerNote: "Pair with USB-C AC charger",
         amazon: "https://www.amazon.ca/s?k=Sabrent+10Gbps+USB-C+Hub+HB-TG5",
@@ -839,8 +839,8 @@
         name: "Plugable 10-in-1 USB-C Hub (USBC-10IN1E)",
         category: "Powered Hub",
         spec: "10 Gbps · 2.5GbE · HDMI 2.1 · 140W PD",
-        price: 65,
-        priceDisplay: "~$52–$75",
+        price: 100,
+        priceDisplay: "~$95–$105 CAD",
         speed: "10 Gbps data ports",
         powerNote: "Supports wall AC power brick",
         amazon: "https://www.amazon.ca/s?k=Plugable+USBC-10IN1E",
@@ -851,8 +851,8 @@
         name: "Anker Desktop 10Gbps Docking Station",
         category: "Powered Hub",
         spec: "10 Gbps · Included AC Power Brick",
-        price: 135,
-        priceDisplay: "~$120–$189",
+        price: 190,
+        priceDisplay: "~$165–$250 CAD",
         speed: "10 Gbps data ports",
         powerNote: "Includes dedicated AC adapter",
         amazon: "https://www.amazon.ca/s?k=Anker+10Gbps+USB-C+Docking+Station+AC+Power",
@@ -865,7 +865,7 @@
         category: "Powered Hub",
         spec: "Test existing setup first",
         price: 0,
-        priceDisplay: "$0",
+        priceDisplay: "$0 CAD",
         speed: "5 Gbps (Seagate) / 10 Gbps (Direct)",
         powerNote: "Bus-powered if direct to Mac",
         amazon: ""
@@ -875,8 +875,8 @@
         name: "Kingston XS1000 1TB Portable SSD",
         category: "Portable SSD",
         spec: "1TB · Pre-built · Ultra-compact",
-        price: 165,
-        priceDisplay: "~$160–$170",
+        price: 115,
+        priceDisplay: "~$90–$130 CAD",
         speed: "Up to 1,050 MB/s",
         powerNote: "No assembly needed",
         amazon: "https://www.amazon.ca/s?k=Kingston+XS1000+1TB+External+SSD",
@@ -888,8 +888,8 @@
         name: "Samsung T7 1TB Portable SSD",
         category: "Portable SSD",
         spec: "1TB · Pre-built · Metal Unibody",
-        price: 229,
-        priceDisplay: "~$227–$229",
+        price: 130,
+        priceDisplay: "~$100–$140 CAD (sale)",
         speed: "Up to 1,050 MB/s",
         powerNote: "Proven reliability",
         amazon: "https://www.amazon.ca/s?k=Samsung+T7+1TB+Portable+SSD",
@@ -901,8 +901,8 @@
         name: "Samsung T9 2TB Portable SSD",
         category: "Portable SSD",
         spec: "2TB · Pre-built · Rugged",
-        price: 350,
-        priceDisplay: "~$349.99",
+        price: 340,
+        priceDisplay: "~$250–$350 CAD (sale)",
         speed: "~1,000 MB/s on M1 Mac",
         powerNote: "2x2 falls back to 10Gbps on M1",
         amazon: "https://www.amazon.ca/s?k=Samsung+T9+2TB+Portable+SSD",
@@ -940,7 +940,7 @@
       const hub = byId[hubSelect.value];
 
       const total = ssd.price + (enc ? enc.price : 0) + hub.price;
-      document.getElementById("total-price").textContent = `$${total}`;
+      document.getElementById("total-price").textContent = `$${total} CAD`;
       document.getElementById("combo-speed").textContent = ssd.speed.replace(" (in 10G enc.)", "");
 
       const badgeWrap = document.getElementById("power-badge-wrap");
@@ -1015,7 +1015,7 @@
     }
 
     // Default to Sweet Spot
-    ssdSelect.value = "wd-sn5100-1tb";
+    ssdSelect.value = "kingston-nv3-1tb";
     encSelect.value = "sabrent-ec-snve";
     hubSelect.value = "plugable-10in1";
     updateBuilder();
